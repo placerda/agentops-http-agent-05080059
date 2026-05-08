@@ -1,0 +1,11 @@
+version: 1
+agent: "http://127.0.0.1:8787/"
+dataset: .agentops/data/http.jsonl
+request_field: message
+response_field: text
+thresholds:
+  coherence: ">=3"
+  fluency: ">=3"
+  similarity: ">=3"
+  f1_score: ">=0.5"
+  avg_latency_seconds: "<=2"
